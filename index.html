@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSI Indaba 2026 Sponsorship Packages</title>
+    <style>
+        :root {
+            --primary: #003366; /* Deep Navy Blue */
+            --secondary: #0056b3; /* Bright Royal Blue */
+            --accent: #007bff; /* Lighter Blue for highlights */
+            --light-blue: #e6f0ff; /* Very pale blue for backgrounds */
+            --dark: #1a1a1a;
+            --light: #f8fbfd;
+            --border: #dce7f0;
+            --shadow: 0 4px 6px rgba(0, 51, 102, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Hero Section with Image */
+        header {
+            background: linear-gradient(rgba(0, 31, 63, 0.85), rgba(0, 86, 179, 0.85)), url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=2574&auto=format&fit=crop') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-radius: 0 0 12px 12px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .theme-badge {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 1px solid var(--primary);
+        }
+        
+        /* Programme Architecture Section */
+        .programme-section {
+            margin-bottom: 60px;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background-color: var(--secondary);
+            border-radius: 2px;
+        }
+        
+        .programme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .programme-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+        
+        .programme-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 51, 102, 0.15);
+        }
+        
+        .programme-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .programme-content {
+            padding: 25px;
+        }
+        
+        .programme-day {
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .programme-card h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        
+        .programme-card p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+        
+        /* Tier Grid */
+        .tier-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .tier-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .tier-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 51, 102, 0.2);
+            border-color: var(--secondary);
+        }
+        
+        .tier-header {
+            padding: 25px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        
+        /* Blue Gradient Variations for Tiers */
+        .principal .tier-header {
+            background: linear-gradient(135deg, #001f3f, #003366);
+        }
+        
+        .platinum .tier-header {
+            background: linear-gradient(135deg, #003366, #0056b3);
+        }
+        
+        .gold .tier-header {
+            background: linear-gradient(135deg, #0056b3, #007bff);
+        }
+        
+        .silver .tier-header {
+            background: linear-gradient(135deg, #007bff, #4da6ff);
+        }
+        
+        .bronze .tier-header {
+            background: linear-gradient(135deg, #4da6ff, #80bfff);
+        }
+        
+        .tier-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .tier-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .tier-price span {
+            font-size: 1rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        
+        .tier-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .tier-features {
+            list-style: none;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+        
+        .tier-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: flex-start;
+            color: #444;
+            font-size: 0.95rem;
+        }
+        
+        .tier-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .tier-features li:before {
+            content: "✓";
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .tier-select {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            background-color: var(--light-blue);
+            border-radius: 6px;
+            margin-top: auto;
+            border: 1px solid var(--border);
+        }
+        
+        .tier-select label {
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            color: var(--primary);
+        }
+        
+        .tier-select input[type="checkbox"] {
+            margin-right: 10px;
+            transform: scale(1.5);
+            accent-color: var(--primary);
+        }
+        
+        /* Split Section for About/Info */
+        .split-section {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 50px;
+            align-items: center;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+        
+        .split-content {
+            flex: 1;
+        }
+        
+        .split-image {
+            flex: 1;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .split-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .order-section, .info-section {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            margin-bottom: 40px;
+            border: 1px solid var(--border);
+        }
+        
+        .order-section h2, .info-section h2 {
+            color: var(--primary);
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 2rem;
+            border-bottom: 2px solid var(--light-blue);
+            padding-bottom: 15px;
+        }
+        
+        .order-summary {
+            background-color: var(--light-blue);
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+            border: 1px solid var(--border);
+        }
+        
+        .order-summary h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        .selected-tiers {
+            list-style: none;
+        }
+        
+        .selected-tiers li {
+            padding: 12px 0;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .selected-tiers li:last-child {
+            border-bottom: none;
+        }
+        
+        .total-section {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid var(--primary);
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+            background-color: #fff;
+        }
+        
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--secondary);
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(0, 86, 179, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+            display: block;
+        }
+        
+        .submit-btn:hover {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            transform: translateY(-3px);
+            box-shadow: 0 7px 14px rgba(0, 51, 102, 0.2);
+        }
+        
+        .info-section p {
+            margin-bottom: 15px;
+            color: #444;
+        }
+        
+        .benefits-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95rem;
+        }
+        
+        .benefits-table th, .benefits-table td {
+            border: 1px solid var(--border);
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .benefits-table th {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .benefits-table tr:nth-child(even) {
+            background-color: var(--light-blue);
+        }
+        
+        .benefits-table tr:hover {
+            background-color: #d0e4ff;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 8px 8px 0 0;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--accent);
+        }
+        
+        @media (max-width: 768px) {
+            .tier-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .split-section {
+                flex-direction: column;
+                padding: 25px;
+            }
+            
+            .order-section, .info-section {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .benefits-table {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section with Background Image -->
+        <header>
+            <div class="theme-badge">Theme: Rewriting South Africa's Social Contract through Transformative Corporate Social Investment</div>
+            <h1>CSI Indaba 2026 Sponsorship Packages</h1>
+            <p class="subtitle">Join us in inaugurating a 25-year national transformation program to dismantle inequality by addressing South Africa's five binding constraints through coordinated Corporate Social Investment and Broad-Based Black Economic Empowerment efforts.</p>
+        </header>
+        
+        <!-- Programme Architecture Section -->
+        <div class="programme-section">
+            <h2 class="section-title">Programme Architecture: Mapping the Indaba</h2>
+            <div class="programme-grid">
+                <div class="programme-card">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2574&auto=format&fit=crop" alt="Day 1 Keynotes" class="programme-img">
+                    <div class="programme-content">
+                        <div class="programme-day">Day 1</div>
+                        <h3>Keynotes – Establishing the Inequality Mandate</h3>
+                        <p>Introducing the intellectual, historical, and policy foundations of the Indaba. Keynotes will examine the anatomy and interdependence of the five binding constraints.</p>
+                    </div>
+                </div>
+                <div class="programme-card">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2574&auto=format&fit=crop" alt="Day 2 Panels" class="programme-img">
+                    <div class="programme-content">
+                        <div class="programme-day">Day 2</div>
+                        <h3>Panels – Navigating the Binding Constraints</h3>
+                        <p>Translating theory into dialogue with CEOs, policymakers, youth leaders, and researchers. Converting insight into cross-sector partnerships and informed strategies.</p>
+                    </div>
+                </div>
+                <div class="programme-card">
+                    <img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=2574&auto=format&fit=crop" alt="Day 3 Workshops" class="programme-img">
+                    <div class="programme-content">
+                        <div class="programme-day">Day 3</div>
+                        <h3>Workshops – Designing the Next 25 Years</h3>
+                        <p>Shifting from reflection to design through hands-on action labs addressing systems-change methodologies, evidence frameworks, and long-term CSI/BBBEE planning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Tier Grid -->
+        <div class="tier-grid">
+            <!-- Principal Partner Tier -->
+            <div class="tier-card principal">
+                <div class="tier-header">
+                    <div class="tier-name">Principal Partner</div>
+                    <div class="tier-price">ZAR 1,598,980 <span>/ year</span></div>
+                </div>
+                <div class="tier-content">
+                    <ul class="tier-features">
+                        <li><strong>Exclusive Naming Rights</strong> to the CSI Indaba itself</li>
+                        <li><strong>Full Stage Package</strong>: 1h30 panel discussion, 45-minute keynote, and 40-minute workshop</li>
+                        <li><strong>4 Executive Delegation</strong>: 2 in-person, 2 via webinar</li>
+                        <li><strong>Full Season Naming Rights</strong> across all 18 webinar episodes and entire podcast series</li>
+                        <li><strong>2 Dedicated Webinar Episodes</strong> and <strong>2 Dedicated Podcast Episodes</strong></li>
+                        <li><strong>4-Page Insert</strong> in conference magazine and Indaba Annual Report</li>
+                        <li><strong>10 In-Person Tickets</strong> and <strong>30 Webinar Tickets</strong></li>
+                        <li><strong>6 Pre-Event Stories</strong> and <strong>3 Feature Articles</strong></li>
+                        <li><strong>2-Minute Promotional Advert</strong> pre-event</li>
+                        <li><strong>Extended Social Media Campaign</strong> across Facebook, X, LinkedIn, and Instagram</li>
+                    </ul>
+                    <div class="tier-select">
+                        <label>
+                            <input type="checkbox" class="tier-checkbox" data-tier="principal" data-price="1598980">
+                            Select Principal Partner
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Platinum Partner Tier -->
+            <div class="tier-card platinum">
+                <div class="tier-header">
+                    <div class="tier-name">Platinum Partner</div>
+                    <div class="tier-price">ZAR 798,980 <span>/ year</span></div>
+                </div>
+                <div class="tier-content">
+                    <ul class="tier-features">
+                        <li><strong>1h30 Panel Discussion</strong>, <strong>45-Minute Keynote</strong>, and <strong>40-Minute Workshop</strong></li>
+                        <li><strong>4 Executive Delegation</strong>: 2 in-person, 2 via webinar</li>
+                        <li><strong>2 Dedicated Webinar Episodes</strong> and <strong>2 Dedicated Podcast Episodes</strong></li>
+                        <li><strong>3-Page Insert</strong> in conference magazine and Indaba Annual Report</li>
+                        <li><strong>6 In-Person Tickets</strong> and <strong>25 Webinar Tickets</strong></li>
+                        <li><strong>5 Pre-Event Stories</strong> and <strong>2 Feature Articles</strong></li>
+                        <li><strong>1-Minute Promotional Advert</strong> pre-event</li>
+                        <li><strong>Social Media Blasts</strong> across all platforms</li>
+                    </ul>
+                    <div class="tier-select">
+                        <label>
+                            <input type="checkbox" class="tier-checkbox" data-tier="platinum" data-price="798980">
+                            Select Platinum Partner
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Gold Partner Tier -->
+            <div class="tier-card gold">
+                <div class="tier-header">
+                    <div class="tier-name">Gold Partner</div>
+                    <div class="tier-price">ZAR 698,980 <span>/ year</span></div>
+                </div>
+                <div class="tier-content">
+                    <ul class="tier-features">
+                        <li><strong>1-Hour Plenary Session</strong> plus <strong>30-Minute Workshop</strong></li>
+                        <li><strong>2 Executive Delegation</strong>: 1 in-person, 1 in workshop sessions</li>
+                        <li><strong>1 Dedicated Webinar Episode</strong> and <strong>1 Dedicated Podcast Episode</strong></li>
+                        <li><strong>2-Page Insert</strong> in conference magazine and Indaba Annual Report</li>
+                        <li><strong>5 In-Person Tickets</strong> and <strong>20 Webinar Tickets</strong></li>
+                        <li><strong>3 Pre-Event Stories</strong> and <strong>1 Feature Article</strong></li>
+                        <li><strong>1-Minute Promotional Advert</strong> pre-event</li>
+                        <li><strong>Social Media Blasts</strong> across all platforms</li>
+                    </ul>
+                    <div class="tier-select">
+                        <label>
+                            <input type="checkbox" class="tier-checkbox" data-tier="gold" data-price="698980">
+                            Select Gold Partner
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Silver Partner Tier -->
+            <div class="tier-card silver">
+                <div class="tier-header">
+                    <div class="tier-name">Silver Partner</div>
+                    <div class="tier-price">ZAR 598,980 <span>/ year</span></div>
+                </div>
+                <div class="tier-content">
+                    <ul class="tier-features">
+                        <li><strong>30-Minute Workshop Session</strong> only</li>
+                        <li><strong>1 Executive</strong> (in-person speaking opportunity)</li>
+                        <li><strong>1 Dedicated Webinar Episode</strong></li>
+                        <li><strong>1-Page Insert</strong> in conference magazine and Indaba Annual Report</li>
+                        <li><strong>3 In-Person Tickets</strong> and <strong>10 Webinar Tickets</strong></li>
+                        <li><strong>2 Pre-Event Stories</strong></li>
+                        <li><strong>Social Media Blasts</strong> across select platforms</li>
+                    </ul>
+                    <div class="tier-select">
+                        <label>
+                            <input type="checkbox" class="tier-checkbox" data-tier="silver" data-price="598980">
+                            Select Silver Partner
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Split Image & Text Section -->
+        <div class="split-section">
+            <div class="split-image">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=2832&auto=format&fit=crop" alt="Partnership and Collaboration">
+            </div>
+            <div class="split-content">
+                <h2 style="color: var(--primary); margin-bottom: 20px; text-align: left;">About CSI Indaba 2026 Partnership</h2>
+                <p>The CSI Indaba is designed not merely as a convening, but as the first chapter of a generational effort to reshape South Africa's development trajectory. It is an invitation to join a coordinated, evidence-led mission to rewrite the country's social contract through transformative CSI—grounded in collaboration, shared accountability, and sustained structural action.</p>
+                <p>By becoming a partner, your organization will move beyond project-based interventions to address structural root causes of inequality, align CSI and BBBEE efforts, and participate in a 25-year national transformation program with sustained visibility and influence.</p>
+            </div>
+        </div>
+        
+        <!-- Order Summary Section -->
+        <div class="order-section">
+            <h2>Order Summary</h2>
+            <div class="order-summary">
+                <h3>Selected Sponsorship Tiers</h3>
+                <ul class="selected-tiers" id="selectedTiersList">
+                    <li>No tiers selected</li>
+                </ul>
+                <div class="total-section">
+                    <span>Total Investment:</span>
+                    <span id="totalAmount">ZAR 0</span>
+                </div>
+            </div>
+            
+            <form id="sponsorshipForm">
+                <div class="form-group">
+                    <label for="organization">Organization Name</label>
+                    <input type="text" id="organization" name="organization" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactPerson">Contact Person</label>
+                    <input type="text" id="contactPerson" name="contactPerson" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Information or Questions</label>
+                    <textarea id="message" name="message" placeholder="Please share any specific requirements or questions you have about the sponsorship packages"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Sponsorship Inquiry</button>
+            </form>
+        </div>
+        
+        <!-- Benefits Comparison Section -->
+        <div class="info-section">
+            <h2>Sponsorship Benefits Comparison</h2>
+            <p>Compare the comprehensive benefits included in each sponsorship tier to make an informed decision about your partnership with CSI Indaba 2026.</p>
+            
+            <div style="overflow-x: auto;">
+                <table class="benefits-table">
+                    <thead>
+                        <tr>
+                            <th>Benefit Category</th>
+                            <th>Principal Partner</th>
+                            <th>Platinum Partner</th>
+                            <th>Gold Partner</th>
+                            <th>Silver Partner</th>
+                            <th>Bronze Partner</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Price (ZAR)</strong></td>
+                            <td>1,598,980</td>
+                            <td>798,980</td>
+                            <td>698,980</td>
+                            <td>598,980</td>
+                            <td>498,980</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stage Engagement</strong></td>
+                            <td>Full package + naming rights</td>
+                            <td>1h30 panel + 45-min keynote + 40-min workshop</td>
+                            <td>1-hour plenary + 30-min workshop</td>
+                            <td>30-min workshop only</td>
+                            <td>No stage time</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Executive Delegation</strong></td>
+                            <td>4 executives (2 in-person, 2 webinar)</td>
+                            <td>4 executives (2 in-person, 2 webinar)</td>
+                            <td>2 executives (1 in-person, 1 workshop)</td>
+                            <td>1 executive (in-person)</td>
+                            <td>1 executive (guest slot in another tier's webinar)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dedicated Webinar Episodes</strong></td>
+                            <td>2 + full-season naming rights</td>
+                            <td>2</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>0 (Guest appearance only)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dedicated Podcast Episodes</strong></td>
+                            <td>2 + full-series naming rights</td>
+                            <td>2</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Print & Publication</strong></td>
+                            <td>4-page insert + foreword article</td>
+                            <td>3-page insert + introductory article</td>
+                            <td>2-page insert + introductory article</td>
+                            <td>1-page insert + introductory article</td>
+                            <td>Name listed in general partner roll</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tickets & Delegate Materials</strong></td>
+                            <td>10 in-person + 30 webinar + goodie bag inserts</td>
+                            <td>6 in-person + 25 webinar + goodie bag inserts</td>
+                            <td>5 in-person + 20 webinar + goodie bag inserts</td>
+                            <td>3 in-person + 10 webinar + goodie bag inserts</td>
+                            <td>2 in-person + 5 webinar + goodie bag insert</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Promotional Reach</strong></td>
+                            <td>6 pre-event stories + 3 feature articles + 2-min advert + extended social media</td>
+                            <td>5 pre-event stories + 2 feature articles + 1-min advert + social media blasts</td>
+                            <td>3 pre-event stories + 1 feature article + 1-min advert + social media blasts</td>
+                            <td>2 pre-event stories + social media blasts on select platforms</td>
+                            <td>General partner shout-outs on social media</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div style="background-color: var(--light-blue); padding: 20px; border-radius: 6px; margin-top: 30px; border-left: 4px solid var(--secondary);">
+                <h3 style="color: var(--primary); margin-bottom: 15px;">Partnership Roundtable</h3>
+                <p>The Partnership Roundtable represents the pinnacle of influence within the CSI Indaba ecosystem—bringing together a select group of leaders to guide the direction, relevance, and national impact of South Africa's foremost Corporate Social Investment platform.</p>
+                <p style="margin-bottom: 0;">This exclusive strategic forum is reserved for the Naming Rights Partner (Principal) and up to three Platinum Partners who contribute an additional R250,000 each, granting them equal participation rights in planning, agenda-setting, and high-level decision-making processes.</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>CSI Indaba 2026 - Rewriting South Africa's Social Contract through Transformative Corporate Social Investment</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@csiindaba.africa</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+27 11 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>www.csiindaba.africa</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tierCheckboxes = document.querySelectorAll('.tier-checkbox');
+            const selectedTiersList = document.getElementById('selectedTiersList');
+            const totalAmount = document.getElementById('totalAmount');
+            const sponsorshipForm = document.getElementById('sponsorshipForm');
+            
+            // Update order summary when checkboxes change
+            tierCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    updateOrderSummary();
+                });
+            });
+            
+            function updateOrderSummary() {
+                let selectedTiers = [];
+                let total = 0;
+                
+                tierCheckboxes.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        const tierName = checkbox.dataset.tier.charAt(0).toUpperCase() + checkbox.dataset.tier.slice(1) + ' Partner';
+                        const tierPrice = parseInt(checkbox.dataset.price);
+                        selectedTiers.push({name: tierName, price: tierPrice});
+                        total += tierPrice;
+                    }
+                });
+                
+                if (selectedTiers.length === 0) {
+                    selectedTiersList.innerHTML = '<li>No tiers selected</li>';
+                    totalAmount.textContent = 'ZAR 0';
+                } else {
+                    selectedTiersList.innerHTML = '';
+                    selectedTiers.forEach(tier => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `
+                            <span>${tier.name}</span>
+                            <span>ZAR ${tier.price.toLocaleString()}</span>
+                        `;
+                        selectedTiersList.appendChild(li);
+                    });
+                    totalAmount.textContent = `ZAR ${total.toLocaleString()}`;
+                }
+            }
+            
+            // Handle form submission
+            sponsorshipForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const selectedTiers = Array.from(tierCheckboxes)
+                    .filter(checkbox => checkbox.checked)
+                    .map(checkbox => checkbox.dataset.tier);
+                
+                if (selectedTiers.length === 0) {
+                    alert('Please select at least one sponsorship tier.');
+                    return;
+                }
+                
+                const formData = {
+                    organization: document.getElementById('organization').value,
+                    contactPerson: document.getElementById('contactPerson').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    message: document.getElementById('message').value,
+                    selectedTiers: selectedTiers,
+                    totalAmount: totalAmount.textContent
+                };
+                
+                // In a real implementation, this would send data to a server
+                console.log('Form submitted:', formData);
+                alert('Thank you for your sponsorship inquiry! Our team will contact you within 2 business days.');
+                sponsorshipForm.reset();
+                updateOrderSummary();
+            });
+        });
+    </script>
+</body>
+</html>
